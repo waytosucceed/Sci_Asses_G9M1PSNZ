@@ -1,0 +1,276 @@
+{
+  "heading": "Sci_Asses_G9M1PSNZ",
+  "topics": [
+    {
+      "heading": "Homework",
+      "questions": [
+        {
+    "questionNo": 1,
+    "section": "mcq",
+    "marks": 1,
+    "question": "The word Chroma is a Greek word meaning ________, and Graphy means ________.",
+    "options": [
+      { "text": "Colour, pictures" },
+      { "text": "Pictures, colour" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "section": "mcq",
+    "marks": 1,
+    "question": "A saturated solution of potassium chloride is prepared at 60°C and then allowed to cool to room temperature. Some potassium chloride ________ because the solution becomes _______.",
+    "options": [
+      { "text": "Separates out, unsaturated" },
+      { "text": "Separates out, supersaturated" },
+      { "text": "Crystallises out, unsaturated" },
+      { "text": "Crystallises out, supersaturated" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "section": "mcq",
+    "marks": 1,
+    "question": "A solution is always a liquid.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "section": "mcq",
+    "marks": 1,
+    "question": "An aerated drink (soda) is an example of:",
+    "options": [
+      { "text": "Gas in gas solution" },
+      { "text": "Gas in liquid solution" },
+      { "text": "Liquid in liquid solution" },
+      { "text": "Solid in liquid solution" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Seawater can be both a homogeneous and a heterogeneous mixture.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Look at the diagram of the apparatus below:<br><img width='35%' src='./assests/images/1.png'><br>What is the main function of the apparatus shown in the diagram?",
+    "options": [
+      { "text": "To separate immiscible liquids" },
+      { "text": "To condense vapors during distillation" },
+      { "text": "To filter solid impurities from a solution" },
+      { "text": "To evaporate liquids quickly" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Crude oil is separated into petrol, diesel, kerosene, and other fuels by:",
+    "options": [
+      { "text": "Evaporation" },
+      { "text": "Chromatography" },
+      { "text": "Fractional distillation" },
+      { "text": "Filtration" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "section": "mcq",
+    "marks": 1,
+    "question": "A solution containing 50 mL solute in 50 mL solution has a ________ concentration.",
+    "options": [
+      { "text": "100%" },
+      { "text": "50%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "section": "mcq",
+    "marks": 1,
+    "question": "The particle size of a colloid lies between _______.",
+    "options": [
+      { "text": "100nm - 1000nm" },
+      { "text": "1nm - 10nm" },
+      { "text": "10nm - 1000nm" },
+      { "text": "1nm - 1000nm" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "section": "mcq",
+    "marks": 1,
+    "question": "The expansion of matter when heated is maximum in:",
+    "options": [
+      { "text": "Solids" },
+      { "text": "Liquids" },
+      { "text": "Gases" },
+      { "text": "All expand equally" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Why do hot air balloons rise in the atmosphere?",
+    "options": [
+      { "text": "Expansion of gases increases density" },
+      { "text": "Warm air becomes less dense than surrounding cool air" },
+      { "text": "Air molecules contract on heating" },
+      { "text": "Heated air particles stop moving" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "section": "mcq",
+    "marks": 1,
+    "question": "___________ is an example of a non-metal that is liquid at room temperature.",
+    "options": [
+      { "text": "Mercury" },
+      { "text": "Bromine" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Two chemical species X and Y combine to form a product P which contains both X and Y.<br><b>X + Y → P </b><br> X and Y cannot be broken down into simpler substances by simple chemical reactions. Which statements are correct?<br>1. P is a compound<br>2. X and Y are compounds<br>3. X and Y are elements<br>4. P has a fixed composition",
+    "options": [
+      { "text": "1, 2 and 3" },
+      { "text": "1, 2 and 4" },
+      { "text": "2, 3 and 4" },
+      { "text": "1, 3 and 4" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Diffusion occurs when particles move from an area of __________ concentration to an area of __________ concentration.",
+    "options": [
+      { "text": "Low, high" },
+      { "text": "High, low" }
+    ],
+    "answer": 1
+  },
+        {
+          "questionNo": 1,
+          "section": "short",
+          "marks": 3,
+          "question": "When water is heated in a container, the hot water is often observed in the upper region, while the colder water remains in the lower region. Explain why this happens.",
+          "text_area": "",
+          "answer": ["This occurs due to convection. When water is heated, its density decreases, causing it to rise, while colder water, being denser, sinks to the bottom. This creates a circulation called convection currents, which helps in distributing heat in the water."]
+        },
+        {
+          "questionNo": 2,
+          "section": "short",
+          "marks": 3,
+          "question": "Look at the diagram of the apparatus below:<br><img width='35%' src='./assests/images/2.png'><br>Write the name of this apparatus, describe its structure, and explain its purpose.",
+          "text_area": "",
+          "answer": ["<b>Name of the apparatus:</b>Liebig condenser<br><b>Structure:</b> It consists of a straight inner tube through which the vapor passes, surrounded by an outer jacket through which cold water flows. The water inlet is at the lower end and the water outlet at the upper end to ensure efficient cooling.<br><b>Purpose:</b> The apparatus is used in distillation to cool and condense vapors back into liquid form, allowing the separation of components based on their boiling points"]
+        },
+        {
+          "questionNo": 3,
+          "section": "short",
+          "marks": 3,
+          "question": "When matter is ___<b>A</b>____, its particles gain energy and move faster. Once they have enough energy to break free from their ____<b>B</b>___ positions, the spaces between the particles start _____<b>C</b>____. This first causes a slight increase in the ____<b>D</b>___ of matter and then leads to ____<b>E</b>____ such as solid to liquid or liquid to gas.<br><b>A:</b> _____________<br><b>B:</b> _____________<br><b>C:</b> _____________<br><b>D:</b> _____________<br><b>E:</b> _____________<br><br><b>Hint:</b><i> heated, changes in state, size, fixed, increasing </i>",
+          "text_area": "",
+          "answer": ["A= heated<br>B= fixed<br>C= increasing<br>D= size<br>E= changes in state<br><b>Explanation:</b> When matter is heated, its particles gain energy and move faster. Once they have enough energy to break free from their fixed positions, the spaces between the particles start increasing. This first causes a slight increase in the size of matter and then leads to changes in state such as solid to liquid or liquid to gas."]
+        },
+        {
+          "questionNo": 4,
+          "section": "short",
+          "marks": 3,
+          "question": "Two solutions of different substances are prepared. In the first solution, 50 g of solute is dissolved in 250 g of solvent, while in the second solution, 40 g of solute is dissolved in 210 g of solvent. Compare the two solutions and state which one is more concentrated and which one is more dilute, giving a reason for your answer.",
+          "text_area": "",
+          "answer": ["<b>Concentration of solution A:</b><br>Mass of solute = 50g<br>Mass of solvent = 250g<br>So mass of Solution = 50 + 250 = 300g<br>(w/w)% of solution = (mass of solute / mass of solution) x 100<br>= (50/300) x 100 = 16.66 %<br><br><b>Concentration of solution B:</b><br>Mass of solute = 40g<br>Mass of solvent = 210g<br>So mass of Solution = 40 + 210 = 250g<br>(w/w)% of solution = (mass of solute / mass of solution) x 100<br>= (40/250) x 100 = 16%<br>Since solution A has a higher percentage of solute, it is more concentrated, while solution B, with a lower percentage of solute, is more dilute."]
+        },
+        {
+          "questionNo": 5,
+          "section": "short",
+          "marks": 3,
+          "question": "A deodorant spray can often carry a warning: 'Do not expose to temperatures above 50°C.' Explain why this warning is given.",
+          "text_area": "",
+          "answer": ["A deodorant spray can carry a warning not to expose it to temperatures above 50°C because the liquid and gas inside expand when heated. As the temperature rises, the particles move faster and take up more space, increasing the pressure inside the can. If the pressure becomes too high, the can may burst or explode."]
+        },
+        {
+          "questionNo": 6,
+          "section": "short",
+          "marks": 3,
+          "question": "How does temperature and pressure affect the state of matter?",
+          "text_area": "",
+          "answer": ["The state of matter depends on how its particles are arranged and the energy they have.<br><br><b>Effect of Temperature:</b><br>When matter is heated, its particles gain energy and move faster. Once they have enough energy to break free from their fixed positions, the substance changes its state.<br>When matter is cooled, the particles lose energy and move more slowly.With very little energy, their movement becomes restricted, and they settle into fixed positions, causing a change of state.<br><br><b>Effect of Pressure:</b><br>When pressure on matter is increased, the particles are pushed closer together, reducing the space between them. In gases, this makes them denser and can even cause a change of state, like gas turning into liquid. In solids and liquids, the effect is smaller because their particles are already very close.<br>When pressure on matter is decreased, the particles have more space to move apart, which increases the volume. In gases, this can make them expand, and in extreme cases, a liquid may turn into gas at a lower temperature. In solids and liquids, the change is very little."]
+        },
+        {
+          "questionNo": 7,
+          "section": "short",
+          "marks": 3,
+          "question": "What is chromatography technique? Explain how it works and give 2 examples of where it is used.",
+          "text_area": "",
+          "answer": ["Chromatography technique is mainly used to separate two or more colored pigments from a mixture, such as ink or dye, based on their different solubilities in a solvent. The more soluble pigments move faster with the solvent and travel farther, while the less soluble pigments move slower.<br><b>Example:</b> separate different dyes and pigments in ink or paint, test blood samples for drugs or chemicals in forensic science etc."]
+         },
+        {
+          "questionNo": 8,
+          "section": "short",
+          "marks": 3,
+          "question": "Compare the arrangement of particles and the force of attraction between them in solids, liquids, and gases.",
+          "text_area": "",
+          "answer": ["<b>Solids:</b> Particles are closely packed with strong attractive forces, so they can only vibrate in place.<br><br><b>Liquids:</b> Particles are close together but have moderate attractive forces, allowing them to move past each other and flow.<br><br><b>Gases:</b> Particles are far apart with very weak attractive forces, so they move freely in all directions."]
+        },
+        {
+          "questionNo": 1,
+          "marks": 5,
+          "section": "long",
+          "question": "Describe the processes of condensation, freezing, sublimation, and boiling. Explain how each process occurs and give examples for each.",
+          "text_area": "",
+          "answer": ["<b>Condensation:</b> Condensation is the process in which a gas, on cooling at a specific temperature, its particles lose energy, come closer, and turn back into a liquid without any change in its chemical composition.<br><b>Examples:</b> Dew drops on grass, steam turning into water droplets, mist on the car window.<br><br><b>Freezing:</b> Freezing is the process in which a liquid, on cooling at a specific temperature, its particles lose energy, come closer, and turn back into a solid without any change in its chemical composition.<br><b>Examples:</b> Water freezes into ice cubes at 0°C, ice cream mixture freezes into ice cream, juice freezes into ice pops.<br><br><b>Sublimation:</b> Sublimation is the process in which a solid, on heating at a specific temperature, its particles gain enough energy to move freely and change directly into a gas without passing through the liquid state or any change in its chemical composition.<br><b>Examples:</b> Dry ice changes directly into CO2 , camphor sublime into vapor, naphthalene balls slowly disappear into vapor.<br><br><b>Deposition:</b> Deposition is the process in which a gas, on cooling at a specific temperature, its particles lose energy, come closer, and change directly into a solid without passing through the liquid state or any change in its chemical composition.<br><b>Examples:</b> Frost forming on grass, leaves, or cars, snow formation in clouds, soot and carbon particles depositing from smoke onto walls or chimneys."]
+        },
+        {
+          "questionNo": 2,
+          "marks": 5,
+          "section": "long",
+          "question": "Classify the solutions based on the amount of solute present compared to its solubility in the solvent, and give an example for each type.",
+          "text_area": "",
+          "answer": ["Solutions are classified as Unsaturated, Saturated, or Supersaturated solutions on the basis of the amount of solute present in the solvent compared to its solubility limit.<br><br><b>Unsaturated Solution:</b> <br>A solution that can still dissolve more solute at a given temperature is called an unsaturated solution.<br>In other words, it contains less solute than its solubility.<br>Example: A lemonade in which more sugar or lime juice can still dissolve is an example of an unsaturated solution.<br><br><b>Saturated solution:</b> A solution that already contains the maximum amount of solute that can dissolve at a given temperature, so that no more solute can dissolve, is called a saturated solution.<br>In other words, it contains an amount of solute equal to its solubility.<br>Example: A sugar solution in which no more sugar can dissolve at a constant temperature is an example of a saturated solution.<br><br><b>Supersaturated solution:</b> When a saturated solution is heated, it can dissolve more solute than its normal limit, forming a supersaturated solution. This solution is unstable, and when it cools or is disturbed, the extra solute may crystallize or precipitate out.<br>In other words, a supersaturated solution contains more solute than its solubility.<br>Example: When potassium chloride dissolves in water on heating, it can form a supersaturated solution. On cooling to room temperature, the extra potassium chloride crystallizes out.  "]
+        },
+        {
+          "questionNo": 3,
+          "marks": 5,
+          "section": "long",
+          "question": "Describe the properties of a solution.",
+          "text_area": "",
+          "answer": ["<b>Properties of Solution:</b><br><b>Uniform Composition:</b> In a solution, the solute particles are uniformly distributed throughout the solvent. This is why every part of the solution has the same composition.<br><b>Small particle size:</b> The solute particles in a solution are extremely small, usually less than 1 nanometer (10-9metre) in diameter, so they cannot be seen with the naked eye.<br><b>Path of light:</b> Because the solute particles in a solution are extremely small, they do not scatter light passing through the solution. Therefore, the path of the light beam is not visible in the solution.<br><b>Stability:</b> In a solution, the solute particles do not settle down when the solution is left undisturbed. This is why a solution is considered stable.<br><b>Non-separable by filtration:</b> The solute particles in a solution cannot be separated from the solvent by the process of filtration."]
+        },
+        {
+          "questionNo": 4,
+          "marks": 5,
+          "section": "long",
+          "question": "A 0.01% mass by mass (m/m%) solution of sodium chloride (NaCl) in water is prepared. Which of the following correctly represents the composition of the solution?<br>Options:<br>(a) 1 g of NaCl + 100 g of water<br>(b) 0.11 g of NaCl + 100 g of water<br>(c) 0.01 g of NaCl + 99.99 g of water<br>(d) 0.10 g of NaCl + 99.90 g of water<br>Option (a): __________<br>Option (b): __________<br>Option (c): __________<br>Option (d): __________<br><br>Correct Option: ___________ ",
+          "text_area": "",
+          "answer": ["<b>Option (a):</b><br>Mass of solute = 1g<br>Mass of solvent = 100g<br>So mass of Solution = 1 + 100 = 101g<br>(w/w)% of solution = (mass of solute / mass of solution) x 100<br>= (1/101) x 100 = 0.99%<br><br><b>Option (b):</b><br>Mass of solute = 0.11g<br>Mass of solvent = 100g<br>So mass of Solution = 0.11 + 100 = 100.11g<br>(w/w)% of solution = (mass of solute / mass of solution) x 100<br>= (0.11/100.11) x 100 = 0.11%<br><br><b>Option (c):</b><br>Mass of solute = 0.01g<br>Mass of solvent = 99.99g<br>So mass of Solution = 0.01 + 99.99 = 100g<br>(w/w)% of solution = (mass of solute / mass of solution) x 100<br>= (0.01/100) x 100 = 0.01%<br><br><b>Option (d):</b><br>Mass of solute = 0.10g<br>Mass of solvent = 99.90g<br>So mass of Solution = 0.10 + 99.90 = 100g<br>(w/w)% of solution = (mass of solute / mass of solution) x 100<br>= (0.10/100) x 100 = 0.10%<br><br><b>Correct option: (c)</b>"]
+        }
+      ]
+    }
+  ]
+}
